@@ -13,29 +13,9 @@
 
 ---
 
-## 📋 项目简介
 
-基于 Python 的 Telegram 机器人，自动完成多个平台的 SheerID 学生/教师身份认证。机器人自动生成身份信息、创建认证文档并提交到 SheerID 平台，大幅简化认证流程。
 
-### 🎯 支持的认证服务
 
-| 命令 | 服务 | 类型 | 状态 |
-|------|------|------|------|
-| `/verify` | Gemini One Pro | 教师认证 | ✅ 完整 |
-| `/verify2` | ChatGPT Teacher K12 | 教师认证 | ✅ 完整 |
-| `/verify3` | Spotify Student | 学生认证 | ✅ 完整 |
-| `/verify4` | Bolt.new Teacher | 教师认证 | ✅ 完整 |
-| `/verify5` | YouTube Premium Student | 学生认证 | ⚠️ 开发中 |
-
-> **⚠️ 使用前必读**：各模块的 `programId` 可能定期更新，使用前请检查并更新对应模块的 `config.py` 配置，详见下方"配置说明"章节。
-
-### ✨ 核心功能
-
-- 🚀 **自动化流程**：一键完成信息生成、文档创建、认证提交
-- 🎨 **智能生成**：自动生成学生证/教师证 PNG 图片
-- 💰 **积分系统**：签到、邀请、卡密兑换等多种获取方式
-- 🔐 **安全可靠**：MySQL 数据库，支持环境变量配置
-- ⚡ **并发控制**：智能管理并发请求，确保稳定性
 - 👥 **管理功能**：完善的用户管理和积分管理系统
 
 ---
@@ -217,12 +197,6 @@ REGISTER_REWARD = 1    # 注册奖励
 
 ---
 
-## 🤝 联系与合作
-
-- 📢 **Telegram 频道**：[@pk_oa](https://t.me/pk_oa)
-- 📧 **邮箱**：pastking69@gmail.com
-- 🐛 **问题反馈**：[GitHub Issues](https://github.com/PastKing/tgbot-verify/issues)
-
 欢迎合作与交流，有意向请通过以上方式联系。
 
 ---
@@ -236,23 +210,6 @@ REGISTER_REWARD = 1    # 注册奖励
 - 个人使用免费；商业使用请自行优化并承担相应责任
 
 ---
-
-## 📜 开源协议
-
-本项目采用 [MIT License](LICENSE) 开源协议。
-
----
-
-## 🙏 致谢
-
-- 感谢 [@auto_sheerid_bot](https://t.me/auto_sheerid_bot) GGBond 提供的旧版代码基础
-- 感谢所有为本项目做出贡献的开发者
-
----
-
-## 📊 项目统计
-
-[![Star History Chart](https://api.star-history.com/svg?repos=PastKing/tgbot-verify&type=Date)](https://star-history.com/#PastKing/tgbot-verify&Date)
 
 ---
 
